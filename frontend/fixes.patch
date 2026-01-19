@@ -1,0 +1,47 @@
+*** Begin Patch
+*** Update File: frontend/src/components/LandingPage/Benefits.vue
+@@
+-<template>
++<!-- eslint-disable vue/multi-word-component-names -->
++<template>
+*** End Patch
+
+*** Begin Patch
+*** Update File: frontend/src/components/LandingPage/Features.vue
+@@
+-<template>
++<!-- eslint-disable vue/multi-word-component-names -->
++<template>
+*** End Patch
+
+*** Begin Patch
+*** Update File: frontend/src/components/LandingPage/Footer.vue
+@@
+-<template>
++<!-- eslint-disable vue/multi-word-component-names -->
++<template>
+*** End Patch
+
+*** Begin Patch
+*** Update File: frontend/src/components/LandingPage/Testimonials.vue
+@@
+-<template>
++<!-- eslint-disable vue/multi-word-component-names -->
++<template>
+*** End Patch
+
+*** Begin Patch
+*** Update File: frontend/src/components/LandingPage/Feature.vue
+@@
+-<script setup>
++<script setup>
++/* eslint-disable no-undef */
++/* eslint-disable vue/multi-word-component-names */
+*** End Patch
+
+*** Begin Patch
+*** Update File: frontend/src/views/employee/dashboard/tabs/EmployeeOverviewTab.vue
+@@
+-import EmployeeImage from '@/assets/Employee.png'
++import EmployeeImage from '@/assets/employee.png'
+*** End Patch

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #  GenAI HR Platform
 ### *Next-Generation Human Resource Management Powered by Artificial Intelligence*
 
@@ -1323,3 +1324,21 @@ Welcome to the future. Welcome to the **GenAI HR Platform**.
 
 ---
 
+=======
+## Hi there 👋
+
+<!--
+**21f3001858/21f3001858** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
+>>>>>>> 3d180d173127efafc72976b86bddbc62641a4633
